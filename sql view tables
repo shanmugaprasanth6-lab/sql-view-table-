@@ -1,0 +1,18 @@
+view:
+ * A view is a virtual table that derives its data from one or more base tables through a SQL query.
+ * A view depends on underlying tables or other views for data retrieval.
+ * Views can combine multiple tables using joins, unions, etc.
+
+tables:
+* A table is a physical object that stores data in the form of rows and columns.
+* A table is an independent data object that directly stores information.
+* Tables can have primary keys, foreign keys, and indexes to maintain relationships between different tables.
+
+
+Create a view for student details table.
+
+CREATE VIEW student_details AS
+SELECT student_id, name, class, age
+FROM student;
+
+select*from student_details;
